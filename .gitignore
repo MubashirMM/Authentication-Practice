@@ -1,0 +1,7 @@
+.Dependencies/
+.Migrations/
+.vs/.vs/
+bianries/
+bin/
+obj/
+*.user
