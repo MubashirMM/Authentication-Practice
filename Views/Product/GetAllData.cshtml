@@ -1,0 +1,38 @@
+﻿
+@model IEnumerable<Product>
+
+    <style>
+
+        table,thead,th,tr,td{
+            border:solid 2px
+        }
+    </style>
+    
+    <a href="/product/showdata">Add data</a>
+    <br>
+    <table >
+        <thead>
+            <th>Id</th>
+            <th>Name</th>
+            <th>Price</th>
+        <th>Stock</th>
+        <th>Action</th>
+         
+        </thead>
+    @foreach(var a in Model)
+    {
+        <tr>
+            <td>@a.id</td>
+            <td>@a.name</td>
+            <td>@a.price</td>
+            <td>@a.stock</td>
+
+            <td>
+                <a href="/product/delete/@a.id">Delete</a> ||
+                <a href="/product/updatedata/@a.id">Update</a>
+
+            </td>
+        </tr>
+    }
+
+    </table>

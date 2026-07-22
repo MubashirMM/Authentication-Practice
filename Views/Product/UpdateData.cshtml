@@ -1,0 +1,17 @@
+﻿@model Product
+
+<form action="UpdateData" method="post">
+    <input type="number" name="id" value="@Model.id" hidden /><br />
+    <input type="text" name="name" value="@Model.name" /><br />
+    <span asp-validation-for="name"></span><br /> <br />
+
+    <input type="number" name="price" value="@Model.price" /><br />
+    <span asp-validation-for="price"></span><br /> <br />
+
+    <input type="number" name="stock" value="@Model.stock" /><br />
+    <span asp-validation-for="stock"></span><br /> <br />
+
+    <input type="submit" value="Update"/> <br />
+    <a href="product/getalldata">Cancel</a>
+
+</form>

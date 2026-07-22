@@ -1,0 +1,18 @@
+﻿@model Product
+
+<!-- asp-action guarantees the destination route resolves accurately anywhere -->
+<form asp-action="AddData" method="post">
+
+    <input type="text" name="name" placeholder="Enter Name" /><br />
+    <span asp-validation-for="name"></span><br /> <br />
+
+    <!-- Adding step="0.01" allows double/decimal values like 99.99 -->
+    <input type="number" step="0.01" name="price" placeholder="Enter Price" /><br />
+    <span asp-validation-for="price"></span><br /> <br />
+
+    <input type="number" name="stock" placeholder="Enter Stock" /><br />
+    <span asp-validation-for="stock"></span><br /> <br />
+    <input type="number" name="userid" value="0" hidden/>
+
+    <input type="submit" value="Add Data" />
+</form>
